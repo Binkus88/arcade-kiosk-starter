@@ -1,17 +1,25 @@
 /* Arcade Kiosk. Days 1-2: you only write JavaScript. Day 3: you pick the colors here too. */
 :root {
   /* Dark theme (the default). Day 3: pick your own colors. */
-  --bg: #1b1440;
-  --card: #2a2160;
-  --accent: #ff4fa3;
-  --accent-2: #3fd0ff;
-  --highlight: #ffd23f;
-  --text: #f4f1ff;
+  --bg: #0F1721;
+  --card: #1E293B;
+  --accent: #F8FAFC;
+  --accent-2: #4F46E5;
+  --highlight: #0891B2;
+  --text: #FEF3C7;
 }
 
 /* Day 3 YOUR CODE: the light theme.
    JavaScript adds the class "light" to <body>.
    Make a .light rule here that gives the SAME 6 variables light-mode colors. */
+   .light{
+    --bg: #FFFFFF;
+    --card: #F8fAFC;
+    --text: #0F172A;
+    --accent: #4F46E5;
+    --accent-2: #0891B2;
+    --highlight: #95a8ff;
+   }
 
 
 * {
